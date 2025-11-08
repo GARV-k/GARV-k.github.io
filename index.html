@@ -17,13 +17,19 @@
 	<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600&family=Space+Mono:ital@1&display=swap"
 		rel="stylesheet">
 	<link href="style.css" rel="stylesheet">
+	<link href="tooltip-styles.css" rel="stylesheet">
+	
+	<!-- Three.js library for 3D viewers -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/OBJLoader.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/PLYLoader.js"></script>
 </head>
 
 <body>
 	<div class="container">
 		<img class="profile-img" src="images\portfolio_bannerimg.jpg" alt="Profile Picture">
 		<div>
-			<h1>Garv Kaushik <span style="font-size: 14px; color: #666; font-weight: normal; display: inline-block; margin-left: 10px;">[ garvkaushik1 at gmail dot com ]</span></h1>
+			<h1>Garv Kaushik <span class="email-contact">[ garvkaushik1 at gmail dot com ]</span></h1>
 			<p class="contact"> <a class="custom-link" href="mailto:garvkaushik1@gmail.com">Contact</a> | <a
 					class="custom-link" href="https://www.github.com/GARV-k"> GitHub</a> | <a
 					class="custom-link" href="https://scholar.google.com/citations?user=_-SnJssAAAAJ&hl=en"> Scholar</a> | 
@@ -267,71 +273,217 @@ ViBe offers a unique resource for evaluating the reliability of T2V models and p
 	</ul> -->
 
 
+	<h2>Cool Stuff</h2>
+
+	<div class="container cool-stuff">
+		<div class="tile-3d tooltip-item">
+			<div class="hover-tooltip">
+				<h3>Sample Project 1</h3>
+				<p>Write your project description here. This could include details about the methodology, technologies used, or key findings.</p>
+			</div>
+			<canvas id="viewer1" class="viewer-3d"></canvas>
+			<p>Sample Project 1</p>
+		</div>
+		<div class="tile-3d tooltip-item">
+			<div class="hover-tooltip">
+				<h3>Sample Project 2</h3>
+				<p>Write your project description here. Add information about what makes this project interesting or unique.</p>
+			</div>
+			<canvas id="viewer2" class="viewer-3d"></canvas>
+			<p>Sample Project 2</p>
+		</div>
+	</div>
+
 	<h2>Other-projects</h2>
 
 	<div class="container project">
 		<a href="https://github.com/GARV-k/FHE-watermark-net" class="code-project zoomhover">
-			<img class="code-img" src="images\Untitled.png" height="200" width = "400">
+			<img class="code-img" src="images\Untitled.png" height="200" width = "400" alt="AI-FHE Invisible Image Watermarking project screenshot">
 			<p class="code-title custom-link">AI-FHE Invisible Image Watermarking</p>
 		</a>
 		<a href="https://github.com/manas1245agrawal/video_question_answering/tree/main" class="code-project zoomhover">
-			<img class="code-img" src="images\0_nB_MGMu4oVCSzk34.png" height = "200" width = "500">
+			<img class="code-img" src="images\0_nB_MGMu4oVCSzk34.png" height = "200" width = "500" alt="VQA for GIFs project screenshot">
 			<p class="code-title custom-link">VQA for GIFs</p>
 		</a>
 		<a href="https://github.com/aaravm/neural_ode?tab=readme-ov-file" class="code-project zoomhover">
-			<img class="code-img" src="images\Neural_ODE _project.svg" height="250">
+			<img class="code-img" src="images\Neural_ODE _project.svg" height="250" alt="Neural-ODE project screenshot">
 			<p class="code-title custom-link">Neural-ODE</p>
 		</a>
 		<a href="https://drive.google.com/drive/folders/1-FZrqbwGDSBtuGGu8MEPqi8HIalgrrPv" class="code-project zoomhover">
-			<img class="code-img" src="images\VQA_project.png">
+			<img class="code-img" src="images\VQA_project.png" alt="VQA for Biomed-images project screenshot">
 			<p class="code-title custom-link">VQA for Biomed-images</p>
 		</a>
 		<a href="https://github.com/GARV-k/Image-Denoiser/tree/main" class="code-project zoomhover">
-			<img class="code-img" src="images\Image_denoiserproject.png">
+			<img class="code-img" src="images\Image_denoiserproject.png" alt="Image Denoising-Autoencoders project screenshot">
 			<p class="code-title custom-link">Image Denoising-Autoencoders</p>
 		</a>
 
 	</div>
 
-	<h2>Readings</h2>
+	<h2 class="heading-with-tooltip tooltip-item">Readings
+		<div class="hover-tooltip">
+			<h4>Research Papers Collection</h4>
+			<p>A curated collection of research papers I've been reading and studying. These papers span across NLP, multimodal learning, 3D computer vision, neural representations, and graph neural networks - reflecting my research interests and current work.</p>
+		</div>
+	</h2>
 	<ul>
 			<li>
 				<span class="duration">[NLP & Multimodal Learning]</span>
 				<ul>
-					<li>Attention is All You Need (<a class="custom-link" href="https://arxiv.org/abs/1706.03762">Paper</a> )</li>
-					<li>Semantically Grounded QFormer for Efficient Vision Language Understanding (<a class="custom-link" href="https://arxiv.org/abs/2311.07449">Paper</a> )	</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>Attention is All You Need</h4>
+							<p>Foundational paper introducing the Transformer architecture. Add your notes or key takeaways here.</p>
+						</div>
+						Attention is All You Need (<a class="custom-link" href="https://arxiv.org/abs/1706.03762">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>Semantically Grounded QFormer</h4>
+							<p>Add your insights about this paper on efficient vision language understanding.</p>
+						</div>
+						Semantically Grounded QFormer for Efficient Vision Language Understanding (<a class="custom-link" href="https://arxiv.org/abs/2311.07449">Paper</a> )
+					</li>
 				</ul>
 			</li>
 			<li>
 				<span class="duration">[2D/3D Computer Vision]</span>
 				<ul>
-					<li>NeRF: Neural Radiance Fields (<a class="custom-link" href="#">Paper</a> )</li>
-					<li>MeshSDF(<a class="custom-link" href="https://arxiv.org/abs/2006.03997">Paper</a> )</li>
-					<li>DeepSDF(<a class="custom-link" href="https://openaccess.thecvf.com/content_CVPR_2019/html/Park_DeepSDF_Learning_Continuous_Signed_Distance_Functions_for_Shape_Representation_CVPR_2019_paper.html">Paper</a> )</li>
-					<li>Instant-NGP (<a class="custom-link" href="https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf">Paper</a> )</li>
-					<li>PCEDNet : A Lightweight Neural Network for Fast and Interactive Edge Detection in 3D Point Clouds (<a class="custom-link" href="https://arxiv.org/abs/2011.01630">Paper</a> )</li>
-					<li>IM Avatar: Implicit Morphable Head Avatars from Videos (<a class="custom-link" href="https://arxiv.org/abs/2112.07471">Paper</a> )</li>	
-					<li>InstructScene : Instruction-Driven 3D Indoor Scene Synthesis with Semantic Graph Prior (<a class="custom-link" href="https://arxiv.org/abs/2402.04717">Paper</a> )</li>
-					<li>(VQ-VAE) Neural Discrete Representation Learning (<a class="custom-link" href="https://arxiv.org/abs/1711.00937">Paper</a> )</li>
-					<li>TEMOS: Generating diverse human motions from textual descriptions(<a class="custom-link" href="https://arxiv.org/abs/2204.14109">Paper</a> )</li>		
-					<li>Towards Implicit Correspondence in SDF Evolution(<a class="custom-link" href="https://openaccess.thecvf.com/content_ICCV_2017_workshops/papers/w16/Slavcheva_Towards_Implicit_Correspondence_ICCV_2017_paper.pdf?utm_source=chatgpt.com">Paper</a> )</li>
-					<li>PCEDNet : A Lightweight Neural Network for Fast and Interactive Edge Detection in 3D Point Clouds(<a class="custom-link" href="https://arxiv.org/abs/2011.01630">Paper</a> )</li>							
-					<li>Persistence Analysis of Multi-scale Planar Structure Graph in Point Clouds (<a class="custom-link" href="https://www.irit.fr/STORM/site/persistence-analysis-of-multi-scale-planar-structure-graph-in-point-clouds/">Paper</a> )</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>NeRF: Neural Radiance Fields</h4>
+							<p>Revolutionary approach to 3D scene representation. Add your notes here.</p>
+						</div>
+						NeRF: Neural Radiance Fields (<a class="custom-link" href="#">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>MeshSDF</h4>
+							<p>Add your insights about mesh representation using SDFs.</p>
+						</div>
+						MeshSDF(<a class="custom-link" href="https://arxiv.org/abs/2006.03997">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>DeepSDF</h4>
+							<p>Learning continuous signed distance functions for shape representation. Add your takeaways.</p>
+						</div>
+						DeepSDF(<a class="custom-link" href="https://openaccess.thecvf.com/content_CVPR_2019/html/Park_DeepSDF_Learning_Continuous_Signed_Distance_Functions_for_Shape_Representation_CVPR_2019_paper.html">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>Instant-NGP</h4>
+							<p>Fast neural graphics primitives. Add notes about the multi-resolution hash encoding technique.</p>
+						</div>
+						Instant-NGP (<a class="custom-link" href="https://nvlabs.github.io/instant-ngp/assets/mueller2022instant.pdf">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>PCEDNet</h4>
+							<p>Lightweight neural network for edge detection in 3D point clouds. Add your insights.</p>
+						</div>
+						PCEDNet : A Lightweight Neural Network for Fast and Interactive Edge Detection in 3D Point Clouds (<a class="custom-link" href="https://arxiv.org/abs/2011.01630">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>T2ICount</h4>
+							<p>Enhancing cross-modal understanding for zero-shot counting. Add your notes.</p>
+						</div>
+						T2ICount: Enhancing Cross-modal Understanding for Zero-Shot Counting(<a class="custom-link" href="https://arxiv.org/pdf/2502.20625">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>SeamGPT</h4>
+							<p>Auto-regressive surface cutting technique. Add your insights about this paper.</p>
+						</div>
+						SeamGPT: Auto-Regressive Surface Cutting(<a class="custom-link" href="https://victorcheung12.github.io/seamgpt/">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>FlexPara</h4>
+							<p>Flexible neural surface parameterization approach. Add your notes.</p>
+						</div>
+						FlexPara: Flexible Neural Surface Parameterization (<a class="custom-link" href="https://arxiv.org/abs/2504.19210">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>InstructScene</h4>
+							<p>Instruction-driven 3D indoor scene synthesis with semantic graph prior. Add your insights.</p>
+						</div>
+						InstructScene : Instruction-Driven 3D Indoor Scene Synthesis with Semantic Graph Prior (<a class="custom-link" href="https://arxiv.org/abs/2402.04717">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>VQ-VAE</h4>
+							<p>Neural discrete representation learning. Add your understanding of vector quantization.</p>
+						</div>
+						(VQ-VAE) Neural Discrete Representation Learning (<a class="custom-link" href="https://arxiv.org/abs/1711.00937">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>TEMOS</h4>
+							<p>Generating diverse human motions from textual descriptions. Add your notes.</p>
+						</div>
+						TEMOS: Generating diverse human motions from textual descriptions(<a class="custom-link" href="https://arxiv.org/abs/2204.14109">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>Towards Implicit Correspondence in SDF Evolution</h4>
+							<p>Add your insights about SDF evolution and implicit correspondence.</p>
+						</div>
+						Towards Implicit Correspondence in SDF Evolution(<a class="custom-link" href="https://openaccess.thecvf.com/content_ICCV_2017_workshops/papers/w16/Slavcheva_Towards_Implicit_Correspondence_ICCV_2017_paper.pdf?utm_source=chatgpt.com">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>PCEDNet</h4>
+							<p>Lightweight neural network for fast edge detection in point clouds. Add your notes.</p>
+						</div>
+						PCEDNet : A Lightweight Neural Network for Fast and Interactive Edge Detection in 3D Point Clouds(<a class="custom-link" href="https://arxiv.org/abs/2011.01630">Paper</a> )
+					</li>							
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>Persistence Analysis of Multi-scale Planar Structure</h4>
+							<p>Analysis of planar structures in point clouds using persistence. Add your insights.</p>
+						</div>
+						Persistence Analysis of Multi-scale Planar Structure Graph in Point Clouds (<a class="custom-link" href="https://www.irit.fr/STORM/site/persistence-analysis-of-multi-scale-planar-structure-graph-in-point-clouds/">Paper</a> )
+					</li>
 				</ul>
 			</li>
 			<li>
 				<span class="duration">GNNs & Graph Transformers</span>
 				<ul>
-					<li>Semi-Supervised Classification with Graph Convolutional Networks
-						(<a class="custom-link" href="https://arxiv.org/abs/1609.02907">Paper</a> )</li>
-					<li>A Generalization of Transformer Networks to Graphs (<a class="custom-link" href="https://arxiv.org/pdf/2012.09699">Paper</a> )</li>
-					<li>NodeFormer: A Scalable Graph Structure Learning Transformer for Node Classification  (<a class="custom-link" href="https://openreview.net/forum?id=sMezXGG5So">Paper</a> )</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>Graph Convolutional Networks</h4>
+							<p>Semi-supervised classification approach. Add your understanding of spectral graph convolutions.</p>
+						</div>
+						Semi-Supervised Classification with Graph Convolutional Networks
+						(<a class="custom-link" href="https://arxiv.org/abs/1609.02907">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>Graph Transformer Networks</h4>
+							<p>Generalization of transformers to graph-structured data. Add your notes.</p>
+						</div>
+						A Generalization of Transformer Networks to Graphs (<a class="custom-link" href="https://arxiv.org/pdf/2012.09699">Paper</a> )
+					</li>
+					<li class="tooltip-item">
+						<div class="hover-tooltip">
+							<h4>NodeFormer</h4>
+							<p>Scalable graph structure learning transformer for node classification. Add your insights.</p>
+						</div>
+						NodeFormer: A Scalable Graph Structure Learning Transformer for Node Classification  (<a class="custom-link" href="https://openreview.net/forum?id=sMezXGG5So">Paper</a> )
+					</li>
 					
 				</ul>
 			</li>
 	</ul>
 
 
+
+	<!-- 3D Viewer Scripts -->
+	<script src="3d-viewer.js"></script>
+	<script src="init-viewers.js"></script>
 
 </body>
 

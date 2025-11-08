@@ -34,6 +34,14 @@ h1, h2{ /* title */
     font-size: 50px;
 }
 
+h1 .email-contact {
+    font-size: 14px;
+    color: #666;
+    font-weight: normal;
+    display: inline-block;
+    margin-left: 10px;
+}
+
 h2{ /* title publications*/
     font-size: 30px;
     margin: 40px 0px;

@@ -1,0 +1,113 @@
+/* 3D Viewer Styles */
+.cool-stuff {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+	gap: 15px;
+}
+
+.tile-3d {
+	text-align: center;
+	position: relative;
+	cursor: pointer;
+}
+
+.viewer-3d {
+	width: 280px;
+	height: 280px;
+	margin: 0 auto;
+	border-radius: 4px;
+	border: 1px solid white;
+}
+
+.tile-3d p {
+	margin-top: 8px;
+	margin-bottom: 0;
+	font-weight: bold;
+	color: #ccc;
+}
+
+/* Universal tooltip configuration - based on readings section style */
+.tooltip-item {
+	position: relative;
+	cursor: pointer;
+	display: inline-block;
+}
+
+.hover-tooltip {
+	position: absolute;
+	bottom: 100%;
+	left: 0;
+	background-color: rgba(0, 0, 0, 0.95);
+	color: #fff;
+	padding: 12px 16px;
+	border-radius: 6px;
+	border: 1px solid #444;
+	margin-bottom: 10px;
+	width: 350px;
+	max-width: 90vw;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.3s ease, visibility 0.3s ease;
+	pointer-events: none;
+	z-index: 1000;
+	font-size: 13px;
+	line-height: 1.5;
+	text-align: left;
+}
+
+.hover-tooltip::after {
+	content: '';
+	position: absolute;
+	top: 100%;
+	left: 20px;
+	border: 8px solid transparent;
+	border-top-color: rgba(0, 0, 0, 0.95);
+}
+
+.tooltip-item:hover .hover-tooltip {
+	opacity: 1;
+	visibility: visible;
+}
+
+.hover-tooltip h3,
+.hover-tooltip h4 {
+	margin: 0 0 8px 0;
+	font-size: 14px;
+	color: #1e90ff;
+	font-weight: bold;
+}
+
+.hover-tooltip p {
+	margin: 0;
+	font-size: 13px;
+	font-weight: normal;
+	font-family: 'Roboto Mono', monospace;
+	line-height: 1.5;
+}
+
+/* Special positioning for 3D viewer tooltips (centered) */
+.tile-3d .hover-tooltip {
+	left: 50%;
+	transform: translateX(-50%);
+}
+
+.tile-3d .hover-tooltip::after {
+	left: 50%;
+	transform: translateX(-50%);
+}
+
+/* Special positioning for heading tooltips (below instead of above) */
+.heading-with-tooltip .hover-tooltip {
+	bottom: auto;
+	top: 100%;
+	margin-bottom: 0;
+	margin-top: 10px;
+}
+
+.heading-with-tooltip .hover-tooltip::after {
+	top: auto;
+	bottom: 100%;
+	border-top-color: transparent;
+	border-bottom-color: rgba(0, 0, 0, 0.95);
+}
